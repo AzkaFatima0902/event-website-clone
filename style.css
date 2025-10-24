@@ -1,0 +1,284 @@
+*{
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+border: border-box;
+}
+
+/* navbar */
+.navbar{
+    height: 100px;
+    background-color: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.nav-logo{
+    height: 60px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-right: 400px;
+}
+
+.logo{
+    background-image:url(images/logo.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    width: 50%;
+    height: 100%;
+}
+
+
+.nav-options{
+    width: 700px;
+    display: block;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* hero section */
+
+.hero-container{
+    /* background-color: grey; */
+    display: flex;
+    justify-content: space-evenly;
+    height: 400px;
+
+}
+
+.hero-details{
+    /* background-color: green; */
+    height: 200px;
+    width: 500px;
+    margin-left: 60px;
+    margin-top: 50px;
+    font-size: 1.5rem;
+}
+
+.hero-details button{
+    background-color: red;
+    color: white;
+    border: 2px solid white;
+    margin-top: 100px ;
+    margin-left: 150px;
+    height: 50px;
+    width: 200px;
+}
+
+.hero-img1{
+    background-image: url(images/bell\ icon.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 100px;
+    width: 100px;
+    margin-left: 400px;
+    margin-top: 50px;
+}
+
+.hero-img2{
+    background-image: url(images/girl.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 900px;
+    width: 500px;
+}
+
+/* about section */
+
+.about-container{
+    height: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 150px;
+}
+
+.about-details{
+    margin-right: 300px;
+}
+
+.calendar-img{
+    background-image: url(images/calender.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 100px;
+    width: 100px;
+}
+
+.about-date{
+    margin-top: 30px;
+    margin-right: 200px
+}
+
+/* event section */
+.div-icon{
+    color: red;
+}
+
+.div1-ops{
+    display: flex;
+}
+
+.event-img{
+    background-image: url(images/page.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 300px;
+    width: 300px;
+    margin-right: 100px;
+    padding-right: 100px;
+}
+
+.event-detailscontainer{
+    display: flex;
+    justify-content: space-evenly;
+    height: 400px;
+}
+
+.event-msg{
+    margin-right: 350px;
+}
+
+/* resposiveness */
+/* ========== MEDIA QUERIES FOR RESPONSIVENESS ========== */
+
+/* For tablets and small laptops (max-width: 992px) */
+@media (max-width: 992px) {
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .nav-logo {
+    margin-right: 0;
+  }
+
+  .nav-options {
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  /* Hero Section */
+  .hero-container {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    text-align: center;
+  }
+
+  .hero-details {
+    width: 80%;
+    margin: 20px 0;
+  }
+
+  .hero-details button {
+    margin: 20px auto;
+    display: block;
+  }
+
+  .hero-img1,
+  .hero-img2 {
+    margin: 20px auto;
+  }
+
+  /* About Section */
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: auto;
+  }
+
+  .about-details,
+  .calendar-img,
+  .about-date {
+    margin: 10px 0;
+  }
+
+  /* Event Section */
+  .event-detailscontainer {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    text-align: center;
+  }
+
+  .event-msg {
+    margin: 0;
+  }
+
+  .event-img {
+    margin: 20px 0;
+  }
+}
+
+/* For mobile phones (max-width: 576px) */
+@media (max-width: 576px) {
+
+  /* General font scaling */
+  body {
+    font-size: 0.9rem;
+  }
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-options {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  /* Hero Section */
+  .hero-details h1 {
+    font-size: 1.5rem;
+  }
+
+  .hero-details p {
+    font-size: 0.9rem;
+  }
+
+  .hero-details button {
+    width: 80%;
+  }
+
+  .hero-img2 {
+    width: 80%;
+    height: auto;
+  }
+
+  /* About Section */
+  .about-details p {
+    font-size: 0.9rem;
+  }
+
+  /* Event Section */
+  .event-msg h2 {
+    font-size: 1.5rem;
+  }
+
+  .div1-ops {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .div-details h4 {
+    font-size: 1rem;
+  }
+
+  .div-details p {
+    font-size: 0.85rem;
+  }
+}
